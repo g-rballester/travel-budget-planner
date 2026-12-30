@@ -1,0 +1,7 @@
+# Copy to `terraform.tfvars` and replace with your own sandbox GCP project ID.
+project_id          = "your-sandbox-gcp-project-id"
+region              = "us-central1"
+environment         = "dev"
+service_name        = "tripledger-travel-agent"
+container_image     = "us-central1-docker.pkg.dev/your-sandbox-gcp-project-id/tripledger/travel-budget-planner:latest"
+enable_agent_engine = false
